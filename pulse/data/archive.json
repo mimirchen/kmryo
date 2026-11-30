@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-30",
  "weeks": [
+  {
+   "id": "2026-W48",
+   "href": "pulse/weekly/2026-W48.html",
+   "label": "Nov 23–29, 2026",
+   "lead": "Anteris' DurAVR THV Demonstrates 1% Heart Failure Hospitalization, Single-Digit Gradients and No Valve-Related Deaths at 1 Year in Patients With Small Aortic Annuli",
+   "count": 5
+  },
   {
    "id": "2026-W47",
    "href": "pulse/weekly/2026-W47.html",
