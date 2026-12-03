@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "date": "2026-12-03",
+      "title": "PROGRESS Trial: Early TAVR Reduces Death or Heart Failure in Moderate Aortic Stenosis With At-Risk Features",
+      "title_zh": "PROGRESS试验:合并高危特征的中度主动脉瓣狭窄患者,早期TAVR较临床随诊降低死亡/心衰复合终点",
+      "summary_zh": "PROGRESS是一项纳入744例65岁以上中度主动脉瓣狭窄合并高危特征患者的多中心随机对照试验(373例早期经股TAVR vs 371例指南推荐的临床随诊),于2026年TCT大会公布并同步发表于《新英格兰医学杂志》。2年随访显示,早期TAVR组死亡或心衰事件复合终点发生率为16.7%,显著低于随诊组的23.9%,心衰住院率7.4% vs 14.9%;随诊组中57.4%患者最终因狭窄进展仍需换瓣。TAVR组30天死亡率和致残性卒中率均为0%,但两组全因死亡率本身无显著差异。随刊社评提醒,该结果不等于所有中度主动脉瓣狭窄患者都应接受TAVR,人群平均年龄约78岁,结论是否适用于更年轻、无高危特征患者仍待明确。",
+      "summary_en": "PROGRESS, a multicenter RCT of 744 patients aged 65+ with moderate aortic stenosis and at-risk features (373 early transfemoral TAVR vs 371 guideline-directed clinical surveillance), was presented at TCT 2026 and published simultaneously in the New England Journal of Medicine. At 2 years, the composite of death or heart-failure events occurred in 16.7% of the TAVR group versus 23.9% with surveillance, and heart-failure hospitalization was 7.4% vs 14.9%; 57.4% of the surveillance arm eventually needed valve replacement as stenosis progressed. TAVR had 0% 30-day mortality and 0% disabling stroke, but all-cause mortality alone did not differ significantly between arms. An accompanying editorial cautions that the findings do not mean every patient with moderate AS should undergo TAVR, noting the cohort's mean age of about 78 and open questions about generalizability to younger, lower-risk patients.",
+      "source": "NEJM / TCT 2026",
+      "type": "journal",
+      "topic": "TAVI",
+      "weight": 5,
+      "url": "https://www.tctmd.com/news/progress-tavi-effective-safe-moderate-risk-features"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "VERITAS: 1-Year Safety and Effectiveness of the Next-Generation Amulet 360 Left Atrial Appendage Occluder",
+      "title_zh": "VERITAS研究:雅培新一代双密封左心耳封堵器Amulet 360的1年安全性与有效性结果",
+      "summary_zh": "VERITAS研究纳入458例拟行雅培新一代双密封左心耳封堵器Amulet 360植入的房颤患者(平均年龄74.0岁,女性占38.4%),1年结果于2026年TCT大会(11月1日)公布并同步发表于《JACC: Cardiovascular Interventions》。经食道超声评估,1年完全左心耳封堵率达96.3%;器械相关血栓发生率3.3%,缺血性卒中/系统性栓塞发生率1.8%,93.4%患者未发生重大出血事件,口服抗凝药使用率在各随访时点均很低。Amulet 360已于2026年8月获欧盟CE认证,在美国目前仍仅限于临床研究使用。",
+      "summary_en": "The VERITAS study enrolled 458 atrial fibrillation patients (mean age 74.0 years, 38.4% women) with attempted implantation of Abbott's next-generation dual-seal Amulet 360 occluder; 1-year results were presented at TCT 2026 (November 1) and published simultaneously in JACC: Cardiovascular Interventions. Complete LAA closure on transesophageal echocardiography was 96.3% at 1 year, device-related thrombosis occurred in 3.3%, ischemic stroke or systemic embolism in 1.8%, and 93.4% of patients remained free of major bleeding, with low oral anticoagulant use throughout follow-up. Amulet 360 received CE Mark in August 2026 and remains investigational-use-only in the United States.",
+      "source": "JACC: Cardiovascular Interventions / TCT 2026",
+      "type": "journal",
+      "topic": "LAA",
+      "weight": 3,
+      "url": "https://www.tctmd.com/news/laao-amulet-360-device-provides-positive-1-year-results"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "ENCIRCLE: Two-Year Outcomes of Transseptal TMVR With SAPIEN M3 in Severe Mitral Regurgitation",
+      "title_zh": "ENCIRCLE研究2年随访:经房间隔TMVR(SAPIEN M3系统)治疗重度二尖瓣反流的长期结果",
+      "summary_zh": "ENCIRCLE研究主队列共299例不适合外科手术或经导管缘对缘修复(TEER)的重度二尖瓣反流患者,接受经房间隔二尖瓣置换(SAPIEN M3系统),其中202例完成2年随访,数据于2026年TCT大会(11月2日)公布并同步发表于《JACC》。2年时97%患者二尖瓣反流程度≤1级;死亡或心衰住院复合终点发生率为35.6%,仍低于预设的45%的1年性能目标阈值;致残性卒中6.6%、临床显著瓣膜血栓7.1%、需干预的溶血7.6%,无左室流出道梗阻发生。该系统基于1年数据已获美国批准用于不适合外科/TEER的中重度二尖瓣反流患者,但随刊社评指出,TMVR相较TEER或外科手术的优劣仍需更长期的随机对照数据证实。",
+      "summary_en": "In the ENCIRCLE study's main cohort of 299 patients with severe mitral regurgitation ineligible for surgery or TEER who underwent transseptal transcatheter mitral valve replacement with the SAPIEN M3 system, two-year data (available for 202 patients) were presented at TCT 2026 (November 2) and published simultaneously in JACC. At 2 years, 97% of patients had MR grade 1+ or less; the composite of death or heart-failure hospitalization was 35.6%, still below the prespecified 45% one-year performance goal; disabling stroke occurred in 6.6%, clinically significant valve thrombosis in 7.1%, and hemolysis requiring intervention in 7.6%, with no left ventricular outflow tract obstruction. One-year data supported US approval for MR patients ineligible for surgery or TEER, but an accompanying editorial says whether TMVR outperforms TEER or surgery in eligible patients still requires longer-term, randomized evidence.",
+      "source": "JACC / TCT 2026",
+      "type": "journal",
+      "topic": "Mitral",
+      "weight": 3,
+      "url": "https://www.tctmd.com/news/good-outcomes-maintained-2-years-sapien-m3-tmvr-encircle"
+    }
+  ]
+}
