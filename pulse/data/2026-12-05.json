@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "date": "2026-12-05",
+      "title": "FDA Approves Abbott's Next-Generation Amulet 360 Left Atrial Appendage Occluder",
+      "title_zh": "FDA批准雅培新一代左心耳封堵器Amulet 360上市",
+      "summary_zh": "2026年12月1日,美国FDA批准雅培新一代双密封左心耳封堵器Amulet 360上市,用于降低非瓣膜性房颤患者卒中风险,可作为长期口服抗凝治疗的替代选择。批准依据为VERITAS关键性研究——一项单臂研究,在美国、加拿大、欧洲30余家中心入组超过450例患者,经食道超声评估1年完全左心耳封堵率达96.3%。Amulet 360此前已于2026年8月获欧盟CE认证,预计未来数周内在美国启动首批植入;雅培称这是其近一年内第三款获批的电生理/结构心脏病器械。由于VERITAS为单臂设计,尚不能据此证明该器械优于口服抗凝药或其他左心耳封堵装置。",
+      "summary_en": "On December 1, 2026, the FDA approved Abbott's next-generation dual-seal Amulet 360 left atrial appendage occluder to reduce stroke risk in patients with nonvalvular atrial fibrillation, offering an alternative to long-term oral anticoagulation. The approval rests on the VERITAS pivotal study, a single-arm trial enrolling more than 450 patients across 30+ sites in the US, Canada and Europe, which showed 96.3% complete LAA closure on transesophageal echocardiography at 1 year. Amulet 360 received CE Mark in August 2026, and Abbott expects initial US procedures within weeks, calling this its third US electrophysiology/structural-heart device milestone in under a year. As a single-arm study, VERITAS does not establish superiority over oral anticoagulants or other LAA occluders.",
+      "source": "FDA / Abbott",
+      "type": "regulatory",
+      "topic": "LAA",
+      "weight": 4,
+      "url": "https://www.hcplive.com/view/amulet-360-receives-fda-approval-for-stroke-risk-reduction-in-afib"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Edwards Lifesciences Outlines Strategy to Advance Structural Heart Patient Care, Sets 2027 Guidance",
+      "title_zh": "爱德华生命科学公布2027年业绩指引,阐述结构性心脏病业务战略",
+      "summary_zh": "2026年12月4日,爱德华生命科学在年度投资者大会上发布2027年业绩指引:预计总销售额增长8.5%-10.5%,调整后每股收益3.35-3.45美元(中值同比增长约13%,营业利润率扩大约50个基点)。核心TAVR业务预计2027年销售额50.5亿-53.5亿美元,增长6.5%-8.5%;关键里程碑包括中度主动脉瓣狭窄适应症及SAPIEN 3 Ultra RESILIA瓣膜有望获美国批准,以及新一代SAPIEN X4S平台的ALLIANCE试验完成入组。TMTT业务(经导管二尖瓣/三尖瓣治疗,涵盖PASCAL、SAPIEN M3、EVOQUE)预计2027年销售额9.9亿-10.5亿美元。公司重申2028年及以后年均总销售额增速目标约10%,并指出TAVR主动脉瓣反流(TAVR-AR)及结构性心衰等新兴业务2027年贡献仍将有限。",
+      "summary_en": "At its December 4, 2026 annual investor conference, Edwards Lifesciences issued 2027 guidance: total sales growth of 8.5%-10.5% and adjusted EPS of $3.35-$3.45 (about 13% growth at the midpoint, with roughly 50 bps of operating-margin expansion). Core TAVR sales are projected at $5.05-$5.35 billion for 2027 (6.5%-8.5% growth), with milestones including anticipated US approval of a moderate aortic stenosis indication and the SAPIEN 3 Ultra RESILIA valve, plus completed enrollment in the ALLIANCE trial for the next-generation SAPIEN X4S platform. TMTT (transcatheter mitral/tricuspid therapies, including PASCAL, SAPIEN M3 and EVOQUE) sales are projected at $990 million-$1.05 billion. The company reaffirmed a roughly 10% average annual sales-growth target for 2028 and beyond, while flagging that emerging areas such as TAVR for aortic regurgitation (TAVR-AR) and structural heart failure will still contribute only modestly in 2027.",
+      "source": "Edwards Lifesciences",
+      "type": "industry",
+      "topic": "TAVI",
+      "weight": 3,
+      "url": "https://www.stocktitan.net/news/EW/edwards-lifesciences-outlines-strategy-to-advance-structural-heart-1d8u9925snl5.html"
+    }
+  ]
+}
