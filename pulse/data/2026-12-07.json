@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "date": "2026-12-07",
+      "title": "Abbott's Navitor TAVI System Receives CE Mark for Expanded Indication to Treat Failing Surgical Aortic Valves",
+      "title_zh": "雅培Navitor TAVI系统获CE认证扩展适应症,可治疗外科生物瓣衰败(瓣中瓣)",
+      "summary_zh": "2026年12月1日,雅培宣布其自膨式Navitor TAVI系统在欧洲获CE认证扩展适应症,新增瓣中瓣(valve-in-valve)治疗:可用于外科生物主动脉瓣衰败、且开胸手术高危至极高危的患者。该扩展获批依据为VANTAGE试验与TCT注册研究的汇总分析,共纳入209例外科生物瓣衰败的高危患者。此前Navitor已在欧洲获批覆盖全部外科风险等级的原发性主动脉瓣狭窄适应症,本次扩展进一步完善其在结构性心脏病全病程管理中的产品布局。",
+      "summary_en": "On December 1, 2026, Abbott announced an expanded CE Mark for its self-expanding Navitor TAVI system in Europe, adding a valve-in-valve indication for patients with failing surgical bioprosthetic aortic valves who are at high to extreme risk for open-heart surgery. The expansion rests on a pooled analysis of the VANTAGE trial and the TCT Registry covering 209 high-risk patients with degenerated surgical valves. Navitor previously held CE Mark approval for native severe aortic stenosis across all surgical risk categories in Europe, and the new indication broadens its role across the full continuum of structural heart disease care.",
+      "source": "Abbott / DAIC",
+      "type": "regulatory",
+      "topic": "TAVI",
+      "weight": 4,
+      "url": "https://www.dicardiology.com/node/85623"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "VDyne Announces $167 Million Financing to Advance TriNova Transcatheter Tricuspid Valve Replacement Program",
+      "title_zh": "VDyne完成1.67亿美元融资,加速推进TriNova经导管三尖瓣置换项目",
+      "summary_zh": "2026年12月1日,美国明尼苏达州医疗器械公司VDyne宣布完成1.67亿美元融资,由Vensana Capital领投,Elevage Medical Technologies、Sprig Equity及New Enterprise Associates等参与,用于推进其TriNova经导管三尖瓣置换系统的关键性IDE试验TRIVITA及VISTA系列临床研究。TRIVITA计划入组520例中重度及以上三尖瓣反流患者,头对头对比已获批的爱德华EVOQUE系统。TriNova目前仍处于临床研究阶段,尚未在美国或其他地区获批上市,本轮融资是今年结构性心脏病领域规模最大的后期融资之一,反映资本市场对三尖瓣介入竞争格局的持续看好。",
+      "summary_en": "On December 1, 2026, Minnesota-based VDyne announced a $167 million financing round led by Vensana Capital, with participation from Elevage Medical Technologies, Sprig Equity and New Enterprise Associates, to advance its TriNova transcatheter tricuspid valve replacement system through the pivotal TRIVITA IDE trial and the VISTA clinical studies. TRIVITA plans to enroll 520 patients with symptomatic severe or greater tricuspid regurgitation in a head-to-head comparison against Edwards' approved EVOQUE device. TriNova remains investigational and is not yet approved for commercial sale in the US or elsewhere; the round ranks among this year's largest late-stage financings in structural heart.",
+      "source": "VDyne / MedTech Dive",
+      "type": "industry",
+      "topic": "Tricuspid",
+      "weight": 3,
+      "url": "https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Deaths From Heart Valve Disease Rising Again in US Adults 65 and Older, AHA Study Finds",
+      "title_zh": "美国心脏协会研究:65岁以上人群心脏瓣膜病死亡率近五年回升",
+      "summary_zh": "美国心脏协会(AHA)基于1999-2023年CDC死亡证明数据的最新分析显示,美国65岁及以上人群心脏瓣膜病相关死亡率在近二十年持续下降后,2018-2023年间回升近5%,2023年达每10万人109.2例死亡;研究预测到2040年该死亡率仍将维持在相近水平,而非继续下降。主要死因为非风湿性主动脉瓣病变(以主动脉瓣狭窄为主),男性、非西班牙裔白人、非大都市地区居民及85岁以上老年人死亡率最高。该研究已于2026年11月在AHA科学年会上公布,尚未经同行评审,提示尽管TAVR等介入技术已广泛普及,人群层面瓣膜病死亡负担的改善可能已趋于见顶。",
+      "summary_en": "A new American Heart Association analysis of US CDC death-certificate data from 1999-2023 found that valve-related mortality among adults 65 and older, after declining for nearly two decades, rose by almost 5% between 2018 and 2023, reaching 109.2 deaths per 100,000 in 2023; the rate is projected to plateau near that level through 2040 rather than resume its earlier decline. Nonrheumatic aortic valve disease, chiefly aortic stenosis, accounted for most deaths, with the highest rates among men, non-Hispanic white adults, residents of nonmetropolitan areas, and adults 85 and older. Presented at the AHA's November 2026 Scientific Sessions and not yet peer-reviewed, the findings suggest population-level gains from widespread TAVR adoption may be leveling off.",
+      "source": "American Heart Association",
+      "type": "conference",
+      "topic": "Other",
+      "weight": 2,
+      "url": "https://newsroom.heart.org/news/deaths-from-heart-valve-disease-rising-among-u-s-adults-ages-65-and-older"
+    }
+  ]
+}
