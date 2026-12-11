@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "date": "2026-12-11",
+      "title": "Alain Carpentier, Cardiac Surgeon Who Transformed the Mitral Valve Field, Dies at 93",
+      "title_zh": "现代二尖瓣修复之父阿兰·卡彭蒂埃(Alain Carpentier)逝世,享年93岁",
+      "summary_zh": "法国心脏外科先驱阿兰·卡彭蒂埃(Alain Carpentier)于2026年12月1日在诺曼底家中逝世,享年93岁。他创立的\"卡彭蒂埃功能分类\"把二尖瓣疾病的外科修复从个体经验变成可重复、可教学的科学体系,被公认为现代二尖瓣修复术的奠基人;他还率先将牛心包生物瓣推向临床应用,并完成1996年首例微创二尖瓣修复与1998年首例机器人辅助二尖瓣修复,晚年持续参与Carmat全人工心脏的研发。TCTMD于12月7日刊文悼念,结构性心脏病与心外科领域同行广泛追忆其学术遗产。",
+      "summary_en": "French cardiac surgeon Alain Carpentier, widely regarded as the father of modern mitral valve repair, died at his home in Normandy on December 1, 2026, at age 93. His Carpentier functional classification of mitral valve disease turned valve repair from an individual art into a reproducible surgical science; he also pioneered clinical use of bovine pericardial bioprosthetic valves, performed the first minimally invasive mitral repair in 1996 and the first robotic mitral repair in 1998, and remained involved in the Carmat total artificial heart program in his later years. TCTMD published a tribute on December 7, 2026, with colleagues across structural heart and cardiac surgery honoring his legacy.",
+      "source": "TCTMD",
+      "type": "news",
+      "topic": "Mitral",
+      "weight": 3,
+      "url": "https://www.tctmd.com/news/alain-carpentier-cardiac-surgeon-who-transformed-mitral-valve-field-dies-93"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Canon Uses AI to Automate TAVR Measurements Amid Growing Cardiac CT Demand",
+      "title_zh": "佳能推出AI自动化TAVR测量工具TAVR Assist+,应对心脏CT检查量激增",
+      "summary_zh": "佳能医疗(Canon Medical)近日推出新一代人工智能TAVR规划工具TAVR Assist+(亦称Vitrea CT TAVR Planning),可在心脏CT血管成像(CCTA)上自动识别瓣环、冠脉开口高度、左心室流出道、瓦氏窦及主动脉根部角度等关键解剖标志并生成TAVR术前测量数据,医生只需审核、微调而非逐项手动测量。公司内部病例评估显示,相比人工测量,该工具可将用户交互(测量)时间最多缩短53.3%,且不同读片者结果更一致;其底层AI/ML分割与标志点检测算法已于2026年5月获FDA 510(k)许可(编号K260324),验证数据集纳入89例独立TAVR CT规划病例。报道指出,随着TAVR适应症扩展至无症状主动脉瓣狭窄患者,心脏CT检查量持续攀升,结构性心脏病中心对自动化影像处理工具的需求日益增长。",
+      "summary_en": "Canon Medical has launched TAVR Assist+ (also marketed as Vitrea CT TAVR Planning), an AI tool that automatically identifies key anatomical landmarks on cardiac CT angiography - annulus, coronary ostial heights, LVOT, sinuses of Valsalva and aortic root angle - and generates the measurements used for TAVR planning, with clinicians reviewing and refining results rather than measuring manually. In Canon's own case evaluation, the tool cut user interaction (measurement) time by up to 53.3% versus manual measurement while improving inter-reader consistency; the underlying AI/ML segmentation and landmark-detection algorithm received FDA 510(k) clearance in May 2026 (K260324), validated on 89 independent TAVR CT planning datasets. The launch comes as cardiac CT volumes keep rising, partly driven by expanding TAVR eligibility to asymptomatic aortic stenosis patients, adding pressure on structural heart imaging workflows.",
+      "source": "Radiology Business",
+      "type": "industry",
+      "topic": "Imaging",
+      "weight": 2,
+      "url": "https://radiologybusiness.com/topics/cardiac-imaging/computed-tomography-ct/canon-uses-ai-automate-tavr-measurements-amid-growing-cardiac-ct-demand"
+    }
+  ]
+}
