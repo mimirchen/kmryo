@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "date": "2026-12-14",
+      "title": "TTVR, T-TEER, or Meds: TRIPLACE Data Help Refine Who Gets What and When",
+      "title_zh": "TRIPLACE多中心配准数据:三尖瓣置换、缘对缘修复与药物治疗如何选择",
+      "summary_zh": "基于TRIPLACE经导管三尖瓣置换(TTVR)配准研究的两项新对比分析在2026年PCR London Valves大会公布并发表于JACC: Cardiovascular Interventions。其一将TRIPLACE队列395例TTVR患者(24家中心,2017-2025年)与纽约Bronx-Valve配准研究中784例单纯药物治疗患者比较,结果显示TTVR组2年全因死亡或心衰再住院复合终点风险显著更低(校正HR 0.60,95%CI 0.40-0.89,相当于风险降低约40%),全因死亡单独比较HR 0.61(95%CI 0.38-0.99);TTVR组院内死亡率0.8%,30天新发永久起搏器植入率14.8%,严重出血6.5%。其二将TRIPLACE的398例TTVR患者与TRIVALVE配准研究中384例经导管三尖瓣缘对缘修复(T-TEER)患者按倾向匹配比较(合计782例,中位随访276天),TTVR几乎完全消除三尖瓣反流,而T-TEER组常残留轻中度反流,但TTVR组早期全因死亡率更高、主要不良心血管事件(MACE)信号增加。研究者认为两种策略各有取舍,需结合患者解剖与风险分层个体化选择。",
+      "summary_en": "Two new comparative analyses from the TRIPLACE transcatheter tricuspid valve replacement (TTVR) registry, presented at PCR London Valves 2026 and published in JACC: Cardiovascular Interventions, help clarify how TTVR, T-TEER, and medical therapy stack up for severe secondary tricuspid regurgitation. Comparing 395 TRIPLACE TTVR patients (24 centers, 2017-2025) against 784 medically managed patients from the Bronx-Valve registry, the 2-year composite of all-cause death or HF hospitalization was significantly lower with TTVR (adjusted HR 0.60, 95% CI 0.40-0.89, roughly a 40% relative risk reduction), with mortality alone also favoring TTVR (HR 0.61, 95% CI 0.38-0.99); in-hospital mortality was 0.8%, with 30-day new permanent pacemaker in 14.8% and major bleeding in 6.5%. A separate harmonized comparison of 398 TRIPLACE TTVR patients versus 384 T-TEER patients from the TRIVALVE registry (n=782, median follow-up 276 days) found TTVR nearly eliminated TR while T-TEER patients often retained mild-to-moderate residual TR, but TTVR carried an early all-cause mortality penalty and a corresponding MACE signal. Investigators say the data support individualized, anatomy- and risk-based selection between the two transcatheter strategies.",
+      "source": "JACC: Cardiovascular Interventions",
+      "type": "journal",
+      "topic": "Tricuspid",
+      "weight": 4,
+      "url": "https://www.tctmd.com/news/ttvr-t-teer-or-meds-triplace-data-help-refine-who-gets-what-and-when"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "T-TEER Data Point to Fewer HF Hospitalizations: Meta-analysis",
+      "title_zh": "三项随机对照试验汇总分析:三尖瓣缘对缘修复(T-TEER)可降低心衰住院",
+      "summary_zh": "德国学者Thomas Stocker在2026年PCR London Valves大会上公布了对TRILUMINATE Pivotal、Tri.Fr与TRIC-I-HF三项随机对照试验患者水平数据的汇总分析(因CLASP II TR结果尚未发表而未纳入)。结果显示,2年时接受经导管三尖瓣缘对缘修复(T-TEER)患者因心衰再住院的比例为22.1%,显著低于单纯优化药物治疗组的34.1%(风险比0.61,95%CI 0.39-0.96)。讨论嘉宾Anita Asgar指出,各试验入组人群存在差异(如TRIC-I-HF既往心衰住院比例更高、重度/极重度反流比例较低),提示肝淤血、肾功能等合并症可能影响获益大小;Stocker本人也强调T-TEER的死亡率获益仍有待明确证实。",
+      "summary_en": "At PCR London Valves 2026, Thomas Stocker presented a patient-level pooled analysis of three randomized T-TEER trials - TRILUMINATE Pivotal, Tri.Fr, and TRIC-I-HF (CLASP II TR was excluded as unpublished). At 2 years, heart failure hospitalization occurred in 22.1% of T-TEER patients versus 34.1% of those on optimal medical therapy alone (risk ratio 0.61, 95% CI 0.39-0.96). Discussant Anita Asgar cautioned that the trials enrolled somewhat different populations - TRIC-I-HF, for instance, had more prior HF hospitalizations but less massive/torrential TR - suggesting comorbidities like hepatic congestion or renal impairment may modulate the benefit; Stocker noted that a mortality benefit for T-TEER still needs to be established.",
+      "source": "TCTMD / PCR London Valves 2026",
+      "type": "conference",
+      "topic": "Tricuspid",
+      "weight": 3,
+      "url": "https://www.tctmd.com/news/t-teer-data-point-fewer-hf-hospitalizations-meta-analysis"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Dedicated Transjugular TTVR System Looks Good at 1 Year: TRINITY-EU",
+      "title_zh": "专为经颈静脉入路设计的三尖瓣置换系统TRINITY-EU研究1年随访结果良好",
+      "summary_zh": "TRINITY-EU研究在2026年PCR London Valves大会公布了Jenscare LuX-Valve Plus经颈静脉输送经导管三尖瓣置换(TTVR)系统的1年随访数据。该研究在法国、德国、西班牙、丹麦与英国的20家中心共纳入149例重度及以上症状性三尖瓣反流、外科手术高危患者(平均年龄76.9岁,女性占66%),是少数专为经颈静脉入路设计的瓣膜平台之一。研究报告1年内新发永久起搏器植入率为11.9%。研究者认为该系统安全性与有效性表现良好,未来计划开展对比Evoque系统的头对头试验,以进一步明确不同输送路径及瓣膜设计的最佳适用人群。",
+      "summary_en": "The TRINITY-EU study, presented at PCR London Valves 2026, reported 1-year outcomes for Jenscare's LuX-Valve Plus, a dedicated transjugular transcatheter tricuspid valve replacement (TTVR) system. The study enrolled 149 patients with severe or greater symptomatic TR who were at high surgical risk across 20 centers in France, Germany, Spain, Denmark, and the UK (mean age 76.9 years; 66% women), making it one of the few platforms purpose-built for the transjugular route. New permanent pacemaker was required in 11.9% of patients within 1 year. Investigators described the system as safe and effective at this follow-up point, and a planned head-to-head trial against the Evoque system is expected to help define which delivery route and valve design best suit which patients.",
+      "source": "TCTMD / PCR London Valves 2026",
+      "type": "conference",
+      "topic": "Tricuspid",
+      "weight": 2,
+      "url": "https://www.tctmd.com/news/dedicated-transjugular-ttvr-system-looks-good-1-year-trinity-eu"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Deferring PCI Until After TAVI Saves Money: PRO-TAVI",
+      "title_zh": "PRO-TAVI卫生经济学分析:冠脉介入延迟至TAVI术后更省钱且不增加风险",
+      "summary_zh": "在2026年PCR London Valves大会上公布的PRO-TAVI卫生经济学分析显示,对合并主动脉瓣狭窄与冠心病拟行TAVI的患者,将经皮冠状动脉介入(PCI)推迟至TAVI术后进行,比术前常规PCI更省钱,且未增加安全性问题。研究者估算,在荷兰医疗体系下PCI费用约占TAVI总费用的13%,延迟策略因此带来直接成本节约;在每质量调整生命年(QALY)5万欧元的意愿支付阈值下,延迟策略在1年时具有94.7%概率更具成本效益,但该概率在终生预测模型中降至45.1%,1年时两组QALY差异可忽略不计。该分析建立在此前发表于《柳叶刀》、在ACC.26公布的PRO-TAVI随机对照试验基础上(延迟组与术前PCI组1年复合终点分别为24.1%与25.8%,大出血6.2%对14.8%);研究者强调该结论来自荷兰单一医疗体系,不应被解读为\"TAVI患者普遍无需PCI\"。",
+      "summary_en": "A health-economic analysis of the PRO-TAVI trial, presented at PCR London Valves 2026, found that deferring percutaneous coronary intervention (PCI) until after TAVI in patients with concomitant aortic stenosis and coronary artery disease was less costly than routine PCI beforehand, without added safety concerns. Investigators estimated PCI accounts for about 13% of total TAVI-related costs in the Dutch healthcare system, so deferral saves money directly; at a willingness-to-pay threshold of €50,000 per QALY, deferral had a 94.7% probability of being cost-effective at 1 year, though that probability dropped to 45.1% in a lifetime model, with a negligible 1-year QALY difference between strategies. The analysis builds on the randomized PRO-TAVI trial (published in The Lancet, first presented at ACC.26), where the 1-year composite endpoint was 24.1% with deferral versus 25.8% with upfront PCI, and major bleeding was 6.2% versus 14.8%; investigators cautioned the findings, drawn from a single Dutch healthcare system, should not be read as showing PCI is unnecessary in all TAVI patients.",
+      "source": "TCTMD / PCR London Valves 2026",
+      "type": "conference",
+      "topic": "TAVI",
+      "weight": 2,
+      "url": "https://www.tctmd.com/news/deferring-pci-until-after-tavi-saves-money-pro-tavi"
+    }
+  ]
+}
