@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "date": "2026-12-16",
+      "title": "Identifying Structural Heart Disease and Prioritizing Echocardiography Through Artificial Intelligence-Enabled Tele-ECG: An External Validation of the PROVAR+ Study",
+      "title_zh": "PROVAR+外部验证:AI增强远程心电图识别结构性心脏病并分流超声心动图检查",
+      "summary_zh": "该研究是巴西社区筛查项目PROVAR+的外部验证分析,发表于《美国心脏病学杂志》2026年12月15日刊(第281卷,75-82页)。研究纳入3779例社区筛查参与者(中位年龄66岁,女性56.7%),以超声心动图为金标准,24.2%的受试者存在中重度心室功能障碍/肥厚、室壁运动异常、中重度瓣膜病、先天性心脏病或心包疾病等结构性心脏病。AI增强心电图模型(AI-ECG-SHD)的判别能力优于包含临床变量与常规心电图异常的传统模型(AUC 0.80对0.75),准确率59.4%,敏感性87.3%,阴性预测值高达92.6%,诊断比值比7.00,需筛查人数(NNS)4.7。研究者认为,凭借其高阴性预测值,该AI工具可用于在资源有限地区对转诊做超声心动图检查的患者进行优先分级,减少不必要检查。",
+      "summary_en": "This external validation of the PROVAR+ community screening program, published in the December 15, 2026 issue of the American Journal of Cardiology (vol. 281, pp. 75-82), tested an AI-enabled tele-ECG algorithm for flagging structural heart disease (SHD) in 3,779 participants from a Brazilian screening program (median age 66; 56.7% women), 24.2% of whom had echo-confirmed SHD (moderate/severe ventricular dysfunction or hypertrophy, wall-motion abnormalities, moderate/severe valvular disease, congenital heart disease, or pericardial disease). The AI-ECG model outperformed a conventional model using clinical variables and standard ECG abnormalities (AUC 0.80 vs 0.75), with 59.4% accuracy, 87.3% sensitivity, and a 92.6% negative predictive value (diagnostic odds ratio 7.00; number needed to screen 4.7). Investigators say the tool's high negative predictive value supports using it to triage who needs echocardiography, particularly in low-resource settings.",
+      "source": "American Journal of Cardiology",
+      "type": "journal",
+      "topic": "Imaging",
+      "weight": 3,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0002914926006569"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "The Future of Interventional and Structural Training in Cardiology: What Are We Still Missing?",
+      "title_zh": "结构性心脏病介入培训的未来:我们还缺什么?",
+      "summary_zh": "TCTMD于2026年12月15日刊发由Hafez Golzarian, DO, MBA撰写的观点文章,就结构性心脏病亚专科培训体系展开讨论。作者认为,随着TAVI、经导管二尖瓣/三尖瓣介入等技术快速普及、术式日益复杂,对于希望从事全面结构性心脏病临床实践的学员而言,在常规介入心脏病学培训之外再接受一年专门的结构性心脏病强化培训(即\"第二年\")应当成为常规标准,而非例外性安排。文章反映了业内对现行培训年限与病例量要求能否跟上结构性介入技术扩张速度的持续讨论。",
+      "summary_en": "In a December 15, 2026 opinion piece on TCTMD, Hafez Golzarian, DO, MBA, argues that as TAVI and transcatheter mitral/tricuspid procedures grow more common and more complex, a dedicated additional year of structural heart training beyond standard interventional fellowship should become the norm, not the exception, for trainees aiming for a comprehensive structural heart practice. The piece reflects an ongoing debate in the field over whether current fellowship length and case-volume requirements are keeping pace with the rapid expansion of structural interventions.",
+      "source": "TCTMD",
+      "type": "news",
+      "topic": "Other",
+      "weight": 1,
+      "url": "https://www.tctmd.com/news/future-interventional-and-structural-training-cardiology-what-are-we-still-missing"
+    }
+  ]
+}
