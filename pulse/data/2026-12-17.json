@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "date": "2026-12-17",
+      "title": "FDA Issues Early Alert on Edwards Lifesciences' Recall of ECLIPTIS Left Atrial Appendage Exclusion System",
+      "title_zh": "FDA就Edwards Ecliptis左心耳切除系统召回发布早期警示",
+      "summary_zh": "美国FDA于2026年12月15日就Edwards Lifesciences旗下ECLIPTIS左心耳切除系统发布早期警示。该系统是一款用于心脏外科手术中同期切除左心耳的缝合夹闭装置,于2026年6月经510(k)途径获批,目前仅在美国少数中心小范围应用。公司收到多起报告,显示夹闭装置可能在植入操作中移位,或在手术完成后发生脱位甚至完全脱落;一旦左心耳闭合失效,房颤患者卒中风险可能上升,脱落的夹子还可能损伤冠状动脉旁路移植物或造成心脏磨损,严重时需再次手术取出。Edwards已于11月24日致信各使用机构,要求立即停用并隔离库存器械;截至目前公司尚未收到与该问题相关的严重伤害或死亡报告,FDA也尚未对此次召回作出正式分级。这是Edwards进入由波士顿科学Watchman、雅培Amulet、AtriCure AtriClip主导的左心耳封堵/切除赛道后遇到的首个重大产品安全信号。",
+      "summary_en": "The US FDA issued an Early Alert on December 15, 2026 regarding Edwards Lifesciences' ECLIPTIS Left Atrial Appendage Exclusion System, a surgical clip-based device used to exclude the LAA during concomitant open-heart surgery. Cleared via the FDA's 510(k) pathway in June 2026 and still in limited US release, the device has drawn reports of its clip shifting during implantation or becoming displaced or fully detached after the procedure; loss of LAA closure could raise stroke risk in atrial fibrillation patients, and a detached clip could injure a coronary bypass graft or abrade the heart, potentially requiring surgical retrieval. Edwards notified customers on November 24 to stop using the device and quarantine remaining units; the company has reported no serious injuries or deaths to date, and the FDA has not yet assigned a recall classification. The episode is the first major safety signal for Edwards since it entered the LAA exclusion/occlusion space, where Boston Scientific's Watchman, Abbott's Amulet, and AtriCure's AtriClip are established competitors.",
+      "source": "FDA",
+      "type": "regulatory",
+      "topic": "LAA",
+      "weight": 3,
+      "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system"
+    }
+  ]
+}
