@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "date": "2026-12-18",
+      "title": "TAVR in Patients with Moderate Aortic Stenosis with At-Risk Features (PROGRESS Trial)",
+      "title_zh": "PROGRESS随机试验:中度主动脉瓣狭窄伴高危特征患者,TAVR优于临床随访",
+      "summary_zh": "PROGRESS随机对照试验纳入744例中度主动脉瓣狭窄合并至少一项高危特征的患者,在TCT 2026大会公布并同步发表于《新英格兰医学杂志》。2年随访时,TAVR组死亡或心衰事件的Kaplan-Meier估计发生率为16.7%,显著低于临床随访组的23.9%(绝对风险差-7.2个百分点,95%CI -13.1至-1.3,P=0.02 for superiority),获益主要来自心衰住院减少(26例 vs 52例)。随访期间81.4%的临床随访组患者进展为重度狭窄,57%在2年内接受延迟换瓣。研究者指出中度AS并非“良性”疾病,但该结果也引发是否应为所有中度AS患者扩大TAVR适应证的争论。",
+      "summary_en": "The randomized PROGRESS trial enrolled 744 patients with moderate aortic stenosis and at least one at-risk feature, presented as a late-breaker at TCT 2026 and published simultaneously in the New England Journal of Medicine. At 2 years, the Kaplan-Meier estimate of death or heart-failure events was 16.7% with TAVR versus 23.9% with clinical surveillance (risk difference -7.2 percentage points, 95% CI -13.1 to -1.3, P=0.02 for superiority), driven largely by fewer heart-failure hospitalizations (26 vs 52 patients). Among surveillance patients, 81.4% progressed to severe AS and 57% underwent delayed valve replacement within 2 years, reigniting debate over whether TAVR should be offered earlier in moderate AS.",
+      "source": "NEJM",
+      "type": "journal",
+      "topic": "TAVI",
+      "weight": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970708/"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Abbott Receives FDA Approval for Next-Generation Amulet 360 Left Atrial Appendage Occluder",
+      "title_zh": "雅培新一代Amulet 360左心耳封堵器获FDA批准",
+      "summary_zh": "美国FDA批准雅培新一代左心耳封堵器Amulet 360上市,用于非瓣膜性房颤患者的卒中预防。批准主要依据VERITAS研究的早期数据,该研究在美、加、欧三地30余家中心入组超过450例患者,1年随访显示左心耳完全封堵率达96.3%,98%患者无缺血性卒中及血栓相关并发症,心血管死亡率低于2%。Amulet 360沿用双密封设计,外盘顺应性更佳,可适配更多形态的左心耳解剖。首批美国手术预计未来数周内展开,此次获批被视为雅培在波士顿科学、强生近期遇挫的左心耳封堵市场中进一步扩大领先优势。",
+      "summary_en": "The FDA approved Abbott's next-generation Amulet 360 left atrial appendage occluder for stroke-risk reduction in patients with non-valvular atrial fibrillation. The approval rested largely on initial data from the VERITAS trial, which enrolled more than 450 patients at over 30 sites across the US, Canada and Europe; at 1 year, complete LAA closure was achieved in 96.3% of patients, 98% were free of ischemic stroke or thrombus-related complications, and cardiovascular mortality was below 2%. Amulet 360 retains the dual-seal design with a more conformable outer disc for a wider range of appendage anatomies. Initial US procedures are expected within weeks, with the approval seen as extending Abbott's lead in the LAAC market as rivals Boston Scientific and J&J face recent setbacks.",
+      "source": "FDA",
+      "type": "regulatory",
+      "topic": "LAA",
+      "weight": 4,
+      "url": "https://citoday.com/news/fda-approves-abbotts-amulet-360-laa-occluder"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Percutaneous Transcatheter Mitral Valve Replacement for Symptomatic Mitral Regurgitation: 2-Year Outcomes From the ENCIRCLE Trial",
+      "title_zh": "ENCIRCLE试验2年结果:经间隔SAPIEN M3经导管二尖瓣置换治疗症状性二尖瓣反流",
+      "summary_zh": "ENCIRCLE试验评估经静脉-房间隔途径置入SAPIEN M3人工瓣膜,治疗不适合外科手术或TEER的重度二尖瓣反流患者,2年随访结果在TCT 2026公布并发表于《美国心脏病学会杂志》(JACC)。299例接受治疗的患者中,202例(符合随访条件者的96.2%)完成2年随访;全因死亡或心衰住院复合终点发生率为35.6%(全因死亡25.1%,心衰住院23.0%),1年死亡率13.9%。反流基本持续消除,存活者的症状及功能改善得以维持。研究者强调2年数据为描述性分析(仅1年为预设终点),卒中、瓣膜血栓及溶血等安全性问题仍需关注,TMVR相对TEER或外科手术的优劣地位仍待明确。",
+      "summary_en": "The ENCIRCLE trial of transseptal transcatheter mitral valve replacement with the SAPIEN M3 valve, in patients with severe mitral regurgitation ineligible for surgery or TEER, reported 2-year outcomes at TCT 2026, published in JACC. Of 299 patients treated, 202 (96.2% of those eligible) completed 2-year follow-up; the composite of all-cause mortality or heart-failure hospitalization was 35.6% (25.1% mortality, 23.0% HFH), with 1-year mortality at 13.9%. MR reduction remained durable with sustained symptomatic and functional improvement among survivors. Investigators noted the 2-year analysis was descriptive (only 1-year was prespecified) and that stroke, valve thrombosis and hemolysis remain concerns, leaving TMVR's role relative to TEER or surgery unresolved.",
+      "source": "JACC",
+      "type": "journal",
+      "topic": "Mitral",
+      "weight": 3,
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.047"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Anteris Presents 1-Year DurAVR THV Data in Patients With Small Aortic Annuli",
+      "title_zh": "Anteris公布生物仿生瓣膜DurAVR THV在小主动脉瓣环患者中的1年数据",
+      "summary_zh": "在PCR London Valves 2026大会的TAVI Hotline专场,克利夫兰诊所Rishi Puri公布了Anteris生物仿生球囊扩张瓣膜DurAVR THV在100例小主动脉瓣环重度主动脉瓣狭窄患者中的1年结果。平均跨瓣压差从基线48.1 mmHg降至8.9 mmHg,有效瓣口面积由0.8 cm²增至2.2 cm²,未见中度以上瓣周漏及瓣膜相关死亡;心衰住院率仅1%,NYHA I/II级比例由基线39%升至96%。全因死亡率6%,卒中率3%,新发永久起搏器植入率9%。该数据为企业自报的单臂结果,DurAVR目前仍属在研器械,关键性随机对照PARADIGM试验(NCT07194265)仍在入组。",
+      "summary_en": "At the TAVI Hotline session of PCR London Valves 2026, Rishi Puri (Cleveland Clinic) presented 1-year outcomes for Anteris's biomimetic balloon-expandable DurAVR THV in 100 patients with severe aortic stenosis and small aortic annuli. Mean gradient fell from 48.1 mmHg at baseline to 8.9 mmHg, effective orifice area rose from 0.8 to 2.2 cm², and no moderate-or-greater paravalvular leak or valve-related death occurred; heart-failure hospitalization was 1% and NYHA I/II status rose from 39% at baseline to 96% at 1 year. All-cause mortality was 6%, stroke 3%, and new permanent pacemaker implantation 9%. These are company-reported, single-arm results; DurAVR remains investigational while the pivotal randomized PARADIGM trial (NCT07194265) continues enrolling.",
+      "source": "PCR London Valves 2026",
+      "type": "conference",
+      "topic": "TAVI",
+      "weight": 3,
+      "url": "https://citoday.com/news/anteris-presents-1-year-duravr-thv-data-in-patients-with-small-aortic-annuli"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Abbott's Navitor TAVR System Receives Expanded CE Mark Indication for Failing Surgical Valves",
+      "title_zh": "雅培Navitor TAVR系统获CE认证扩展适应证,用于外科生物瓣衰败的瓣中瓣治疗",
+      "summary_zh": "雅培自膨胀式TAVR系统Navitor在欧洲获批新适应证CE认证,可用于外科生物瓣衰败且外科手术风险为高危至极高危患者的瓣中瓣(valve-in-valve)治疗,作为再次开胸手术的微创替代方案。该扩展适应证基于VANTAGE试验与TVT注册登记库合计209例患者的汇总分析:手术成功率达97%,30天卒中率1.9%,30天死亡率2.9%。Navitor于2021年首次在欧洲获批用于高危重度主动脉瓣狭窄,2025年适应证已扩展至低、中危患者;此次瓣中瓣适应证尚未获FDA批准,美国暂不可及。",
+      "summary_en": "Abbott's self-expanding Navitor TAVR system received an expanded CE Mark in Europe for valve-in-valve use in patients with a failing surgical bioprosthetic aortic valve who are at high to extreme surgical risk, offering a minimally invasive alternative to repeat open-heart surgery. The expanded indication is based on a pooled analysis of 209 patients from the VANTAGE trial and the TVT Registry, showing 97% procedural success with 30-day stroke and mortality rates of 1.9% and 2.9% respectively. Navitor first received CE Mark in 2021 for high-risk severe aortic stenosis, with coverage expanded to low- and intermediate-risk patients in 2025; the valve-in-valve indication is not yet FDA-approved and remains unavailable in the US.",
+      "source": "CE Mark",
+      "type": "regulatory",
+      "topic": "TAVI",
+      "weight": 3,
+      "url": "https://citoday.com/news/abbotts-navitor-tavr-system-receives-expanded-ce-mark-indication-for-failing-surgical-valves"
+    }
+  ]
+}
