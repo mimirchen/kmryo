@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "weeks": [
+  {
+   "id": "2026-W51",
+   "href": "pulse/weekly/2026-W51.html",
+   "label": "Dec 14–20, 2026",
+   "lead": "TAVR in Patients with Moderate Aortic Stenosis with At-Risk Features (PROGRESS Trial)",
+   "count": 12
+  },
   {
    "id": "2026-W50",
    "href": "pulse/weekly/2026-W50.html",
