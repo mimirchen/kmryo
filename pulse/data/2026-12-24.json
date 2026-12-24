@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "date": "2026-12-24",
+      "title": "Evolution and Prognostic Impact of Tricuspid Regurgitation After Mitral Transcatheter Edge-to-Edge Repair: Insights from the GIOTTO Registry",
+      "title_zh": "GIOTTO注册研究:二尖瓣TEER术后三尖瓣反流的演变及其对预后的影响",
+      "summary_zh": "多中心GIOTTO注册研究纳入812例基线合并三尖瓣反流、成功接受二尖瓣经导管缘对缘修复(M-TEER)的患者,在术后1年随访超声心动图上评估三尖瓣反流的动态演变。在619例1年时存活且未发生事件的患者中,约1/4三尖瓣反流改善,过半保持稳定,约1/6出现恶化;与反流稳定者相比,反流恶化者后续发生死亡或心衰住院的风险显著升高(校正HR 1.68,95%CI 1.04-2.72,P=0.035),而反流改善者未显示独立预后获益。研究提示M-TEER术后应常规随访三尖瓣反流变化趋势,以识别远期高危患者。",
+      "summary_en": "The multicenter GIOTTO registry analyzed 812 patients with baseline tricuspid regurgitation (TR) who underwent successful mitral transcatheter edge-to-edge repair (M-TEER), tracking TR evolution on 1-year echocardiography. Among 619 patients alive and event-free at 1 year, roughly one-quarter showed TR improvement, more than half remained stable, and about one in six worsened; TR worsening was independently associated with a significantly higher risk of subsequent death or heart-failure hospitalization versus stable TR (adjusted HR 1.68, 95% CI 1.04-2.72, P=0.035), while TR improvement conferred no independent prognostic benefit. The findings support routine post-M-TEER surveillance of TR trajectory to flag higher-risk patients.",
+      "source": "J Clin Med",
+      "type": "journal",
+      "topic": "Tricuspid",
+      "weight": 3,
+      "url": "https://www.mdpi.com/2077-0383/16/1/27"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Clinical and neurocognitive outcomes in patients with supra-arch vascular disease following transcatheter aortic valve replacement",
+      "title_zh": "台湾研究:主动脉弓上血管病变不增加TAVR术后卒中及死亡风险,但影响神经认知改善",
+      "summary_zh": "台湾团队(Ko、Kao、Lin等)在《Scientific Reports》发表研究,纳入210例接受TAVR的重度主动脉瓣狭窄患者,其中28.1%合并颈动脉、椎动脉或锁骨下动脉病变(定义为主动脉弓上血管病变,SAVD)。结果显示,SAVD组与非SAVD组相比,1年卒中及全因死亡率均无显著差异(组间P=0.839);但TAVR术后的神经认知功能改善仅见于无SAVD的患者,SAVD患者未观察到同等获益。研究提示合并弓上血管病变不应成为TAVR禁忌,但其影响神经认知获益的机制仍待阐明。",
+      "summary_en": "A Taiwanese team (Ko, Kao, Lin and colleagues) published a study in Scientific Reports of 210 patients with severe aortic stenosis undergoing TAVR, 28.1% of whom had carotid, vertebral or subclavian artery disease (defined as supra-arch vascular disease, SAVD). SAVD was not associated with higher 1-year stroke or all-cause mortality versus patients without SAVD (P=0.839), but post-TAVR neurocognitive improvement was observed only in patients without SAVD. The findings suggest SAVD should not be viewed as a contraindication to TAVR, though its effect on neurocognitive benefit warrants further study.",
+      "source": "Scientific Reports",
+      "type": "journal",
+      "topic": "TAVI",
+      "weight": 2,
+      "url": "https://www.nature.com/articles/s41598-026-84480-5"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Cardiac anatomy could influence the success of mitral valve replacement",
+      "title_zh": "维也纳医科大学研究:心脏解剖结构可能影响经导管二尖瓣置换的远期疗效",
+      "summary_zh": "维也纳医科大学团队对145例接受经导管二尖瓣置换(TMVR)的患者进行回顾性分析,利用术前CT测量二尖瓣环大小与形态。1年随访时全因死亡率24.8%(36/145例),心源性死亡率5.5%(8/145例);与存活者相比,心源性死亡患者的二尖瓣环面积丢失更大(999.72±225.72 mm² vs 826.68±189.45 mm²,P=0.022),舒张期前后径等环径也更大(32.8±2.3 mm vs 29.9±3.5 mm,P=0.023)。研究者认为二尖瓣环大小、人工瓣膜与左心室适应能力之间的平衡可能是决定TMVR远期预后的关键因素,提示术前CT解剖评估应更多纳入远期风险分层。",
+      "summary_en": "A Medical University of Vienna team retrospectively analyzed 145 patients undergoing transcatheter mitral valve replacement (TMVR), using preprocedural CT to measure mitral annular size and geometry. At 1 year, all-cause mortality was 24.8% (36/145) and cardiac mortality was 5.5% (8/145); patients who died of cardiac causes had greater annular area loss than survivors (999.72±225.72 mm² vs 826.68±189.45 mm², P=0.022) and larger annular diameters, including diastolic anteroposterior diameter (32.8±2.3 mm vs 29.9±3.5 mm, P=0.023). The authors suggest the balance between annular size, the prosthesis, and left-ventricular adaptability may be decisive for long-term outcomes after TMVR, supporting greater use of preprocedural CT anatomy in risk stratification.",
+      "source": "MedUni Vienna",
+      "type": "news",
+      "topic": "Mitral",
+      "weight": 2,
+      "url": "https://medicalxpress.com/news/2026-12-cardiac-anatomy-success-mitral-valve.html"
+    }
+  ]
+}
