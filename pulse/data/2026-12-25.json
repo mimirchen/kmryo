@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "date": "2026-12-25",
+      "title": "From Procedural Success to Lifetime Strategy: The Next Era of Transcatheter Aortic Valve Replacement",
+      "title_zh": "综述:从「手术成功」迈向「终身策略」——经导管主动脉瓣置换的下一个时代",
+      "summary_zh": "《Journal of Clinical Medicine》（MDPI,第15卷第24期,2026年12月17日在线发表）刊发综述,系统梳理TAVR从单纯追求手术成功转向全生命周期管理的理念转变。文章围绕年轻、预期寿命可达二三十年患者的「终身策略」展开,涵盖二叶瓣解剖、小瓣环、瓣膜-患者不匹配、性别差异等首次植入选瓣考量,以及瓣膜耐久性、人工瓣心内膜炎、再次介入与冠脉通路规划、传导阻滞/卒中/瓣膜血栓/瓣周漏等远期管理要点。作者强调,首枚瓣膜的选型、定位应在植入之初就作为终身治疗路径的第一步来规划,而非仅着眼于单次手术的即刻成功。",
+      "summary_en": "A review published online 17 December 2026 in the Journal of Clinical Medicine (MDPI, vol. 15, issue 24) argues that as TAVR extends to younger patients with life expectancies of two to three decades, the field's central question is shifting from procedural success to lifetime management. The paper covers first-valve selection in the context of a lifetime strategy (bicuspid anatomy, small annuli, prosthesis-patient mismatch, sex-specific considerations) alongside long-term issues including valve durability, prosthetic valve endocarditis, planning for reintervention and coronary access, and conduction disturbance, stroke, valve thrombosis and paravalvular leak.",
+      "source": "J Clin Med",
+      "type": "journal",
+      "topic": "TAVI",
+      "weight": 2,
+      "url": "https://www.mdpi.com/2077-0383/15/24/9933"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Device Selection for Patent Foramen Ovale Closure",
+      "title_zh": "综述:卵圆孔未闭(PFO)封堵器械选择",
+      "summary_zh": "《Journal of Cardiovascular Development and Disease》(MDPI,第13卷第12期,文章编号687,2026年12月21日发表)刊发叙述性综述,聚焦当前及新兴PFO封堵器械的结构设计、生物材料与临床表现,重点比较Amplatzer PFO封堵器(2016年10月获FDA批准)与Gore Cardioform间隔封堵器(2018年3月获FDA批准,同时覆盖PFO与继发孔型房间隔缺损适应症)。文章指出,PFO封堵已获欧美指南认可用于筛选合适患者的卒中二级预防,并将可降解封堵器列为该领域的新兴方向;作为叙述性综述,文中未做正式偏倚风险评估或定量汇总分析。",
+      "summary_en": "A narrative review published 21 December 2026 in the Journal of Cardiovascular Development and Disease (MDPI, vol. 13, issue 12, article 687) surveys the design, biomaterials and clinical performance of current and emerging patent foramen ovale (PFO) closure devices, with particular attention to the Amplatzer PFO Occluder (FDA-approved October 2016) and the Gore Cardioform Septal Occluder (FDA-approved March 2018, indicated for both PFO and secundum atrial septal defect closure). The authors note that PFO closure is now endorsed by European and North American guidelines for secondary stroke prevention in appropriately selected patients, and flag bioresorbable occluders as an emerging direction; as a narrative review, no formal risk-of-bias assessment or quantitative synthesis was performed.",
+      "source": "J Cardiovasc Dev Dis",
+      "type": "journal",
+      "topic": "Other",
+      "weight": 2,
+      "url": "https://www.mdpi.com/2308-3425/13/12/687"
+    }
+  ]
+}
