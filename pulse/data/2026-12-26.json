@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "date": "2026-12-26",
+      "title": "VDyne Raises $167 Million to Advance TriNova Tricuspid Valve Replacement System",
+      "title_zh": "VDyne获1.67亿美元融资,推进TriNova经导管三尖瓣置换系统临床开发",
+      "summary_zh": "VDyne公司宣布获得1.67亿美元总融资(由Vensana Capital领投,Elevage Medical Technologies、Sprig Equity、New Enterprise Associates及创始投资方Jean Boulle MedTech参与跟投),用于推进其经导管三尖瓣置换(TTVR)系统TriNova的临床开发。资金将支持关键性试验TRIVITA(计划入组约520例症状性重度及以上三尖瓣反流患者,头对头比较TriNova与Edwards Evoque)以及VISTA系列研究,为后续申请FDA批准与CE认证积累证据。TriNova目前仍处于研究阶段,尚未获批上市。",
+      "summary_en": "VDyne announced $167 million in total financing, led by Vensana Capital with participation from Elevage Medical Technologies, Sprig Equity, New Enterprise Associates and founding investor Jean Boulle MedTech, to advance clinical development of its TriNova transcatheter tricuspid valve replacement (TTVR) system. The funds will support the pivotal TRIVITA trial, enrolling roughly 520 patients with symptomatic severe-or-greater tricuspid regurgitation in a head-to-head comparison against Edwards' Evoque, plus the VISTA studies, as VDyne builds the evidence base for eventual FDA approval and CE marking; TriNova remains investigational.",
+      "source": "CRT/Cardiac Interventions Today",
+      "type": "industry",
+      "topic": "Tricuspid",
+      "weight": 3,
+      "url": "https://citoday.com/news/vdyne-raises-167-million-to-advance-trinova-tricuspid-valve-replacement-system"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "TRiCares Announces TRICURE EU Pivotal Study Results for the Topaz Transcatheter Tricuspid Valve",
+      "title_zh": "TRiCares公布Topaz经导管三尖瓣系统TRICURE EU关键性研究30天结果",
+      "summary_zh": "在PCR London Valves 2026大会上,TRiCares公布了其经导管三尖瓣置换系统Topaz的TRICURE EU关键性研究30天结果。这项前瞻性、单臂、多中心研究在欧洲6个国家24个中心共入组77例手术风险增高的重度三尖瓣反流(TR)患者,研究达到主要终点:98%患者的TR较基线至少降低1个等级,器械平均植入耗时32分钟。公司同时介绍了已获FDA批准、正在美国及欧洲多国同步推进的TRICURE US IDE关键性试验。",
+      "summary_en": "At PCR London Valves 2026, TRiCares reported 30-day results from the TRICURE EU pivotal study of its Topaz transcatheter tricuspid valve replacement system. The prospective, single-arm, multicenter trial enrolled 77 patients with severe tricuspid regurgitation (TR) at increased operative risk across 24 sites in six European countries, meeting its primary endpoint with 98% of patients achieving at least a one-grade reduction in TR and an average device implantation time of 32 minutes; TRiCares is now also running the FDA-approved TRICURE US IDE pivotal trial in parallel.",
+      "source": "Cardiac Interventions Today",
+      "type": "conference",
+      "topic": "Tricuspid",
+      "weight": 3,
+      "url": "https://citoday.com/news/tricares-announces-tricure-eu-pivotal-study-results-for-topaz"
+    }
+  ]
+}
