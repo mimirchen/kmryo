@@ -2,6 +2,13 @@
  "updated": "2026-12-28",
  "weeks": [
   {
+   "id": "2026-W52",
+   "href": "pulse/weekly/2026-W52.html",
+   "label": "Dec 21–27, 2026",
+   "lead": "Evolution and Prognostic Impact of Tricuspid Regurgitation After Mitral Transcatheter Edge-to-Edge Repair: Insights from the GIOTTO Registry",
+   "count": 8
+  },
+  {
    "id": "2026-W51",
    "href": "pulse/weekly/2026-W51.html",
    "label": "Dec 14–20, 2026",
