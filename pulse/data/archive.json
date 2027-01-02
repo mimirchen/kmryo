@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "weeks": [
   {
    "id": "2026-W52",
@@ -200,5 +200,13 @@
    "count": 71
   }
  ],
- "years": []
+ "years": [
+  {
+   "id": "2026",
+   "href": "pulse/yearly/2026.html",
+   "label": "2026",
+   "lead": "Left Atrial Appendage Closure or Anticoagulation for Atrial Fibrillation",
+   "count": 415
+  }
+ ]
 }
